@@ -1,23 +1,14 @@
 <p align="center">
-  <a href="https://shop.mearm.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mimeindustries/mime.co.uk/HEAD/assets/mearm/logo.svg">
-      <img src="https://raw.githubusercontent.com/mimeindustries/mime.co.uk/HEAD/assets/mearm/logo_bl.svg" alt="MeArm" width="150">
-    </picture>
-  </a>
+  <a href="https://shop.mearm.com/"><img src="assets/mearm-header.png" alt="MeArm Robotics. Build your own robot arm. A Nuka Cola Blue MeArm robot arm." width="840"></a>
 </p>
 
 <p align="center"><strong>The pocket-sized, open source robot arm you build yourself.</strong></p>
 
 <p align="center">
-  <a href="https://shop.mearm.com/">Shop</a> ·
-  <a href="https://shop.mearm.com/pages/mearm-build-instructions">Build instructions</a> ·
-  <a href="https://learn.mearm.com/">Learn</a> ·
-  <a href="https://shop.mearm.com/blogs/news">News</a>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mimeindustries/mime.co.uk/HEAD/assets/mearm/mearm-pi-product.jpg" alt="An orange MeArm with its joystick controller board" height="240">
+  <a href="https://shop.mearm.com/"><img src="assets/button-shop.svg" alt="Shop" height="40"></a>
+  <a href="https://shop.mearm.com/pages/mearm-build-instructions"><img src="assets/button-build.svg" alt="Build instructions" height="40"></a>
+  <a href="https://learn.mearm.com/"><img src="assets/button-learn.svg" alt="Learn" height="40"></a>
+  <a href="https://shop.mearm.com/blogs/news"><img src="assets/button-news.svg" alt="News" height="40"></a>
 </p>
 
 MeArm is a small, affordable robot arm for learning about robotics, electronics and coding. It has four servos, four degrees of freedom and a gripper, and it comes as a flat-pack kit. Control it with joysticks, or program it from an Arduino, micro:bit, Raspberry Pi or Raspberry Pi Pico.
@@ -77,5 +68,5 @@ Found a bug or made an improvement? Open an issue or pull request on the relevan
 
 ## Get help
 
-- **Building or using a kit:** start with the [build instructions](https://shop.mearm.com/pages/mearm-build-instructions), or email [support@mime.co.uk](mailto:support@mime.co.uk)
-- **Schools and everything else:** [info@mime.co.uk](mailto:info@mime.co.uk)
+- **Building or using a kit:** start with the [build instructions](https://shop.mearm.com/pages/mearm-build-instructions)
+- **Still stuck, schools and everything else:** email [service@mearm.com](mailto:service@mearm.com)
