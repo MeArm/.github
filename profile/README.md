@@ -68,5 +68,5 @@ Found a bug or made an improvement? Open an issue or pull request on the relevan
 
 ## Get help
 
-- **Building or using a kit:** start with the [build instructions](https://shop.mearm.com/pages/mearm-build-instructions), or email [support@mime.co.uk](mailto:support@mime.co.uk)
-- **Schools and everything else:** [info@mime.co.uk](mailto:info@mime.co.uk)
+- **Building or using a kit:** start with the [build instructions](https://shop.mearm.com/pages/mearm-build-instructions)
+- **Still stuck, schools and everything else:** email [service@mearm.com](mailto:service@mearm.com)
